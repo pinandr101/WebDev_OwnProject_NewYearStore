@@ -1,0 +1,116 @@
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 3rem;
+}
+
+#cartProductsDiv {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    gap: 2rem;
+}
+
+.productDiv {
+    display: grid;
+    grid-template-columns: 2fr auto auto auto auto;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-left: 4px solid #4CAF50;
+}
+
+.productDiv:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.productDiv h3 {
+    margin: 0;
+    font-size: 1.2em;
+    color: #333;
+    font-weight: 600;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.productDiv button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.productDiv button:hover {
+    background-color: #388E3C;
+    transform: scale(1.1);
+}
+
+.productDiv button:active {
+    transform: scale(0.95);
+}
+
+.productDiv p {
+    margin: 0;
+    min-width: 30px;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #333;
+    background-color: #f0f0f0;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.productDiv span {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #4CAF50;
+    min-width: 80px;
+    text-align: right;
+    padding: 8px 12px;
+    background-color: #f8fff8;
+    border-radius: 6px;
+    border: 1px solid #e0f2e0;
+}
+
+.priceDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.priceDiv h3 {
+    margin: 0;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.priceDiv h3:first-child {
+    opacity: 0.9;
+}
+
+.priceDiv h3:last-child {
+    font-size: 2em;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

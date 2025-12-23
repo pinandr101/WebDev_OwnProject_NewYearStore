@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewYearStore</title>
+  <link rel="stylesheet" href="src/default.css">
+  <link rel="stylesheet" href="src/product-grid.css">
+  <link rel="icon" href="public/logo.png">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html"><img src="public/logo.png"></a>
+    <ul>
+      <li><a href="spruces.html">Ёлки</a></li>
+      <li><a href="stars.html">Звёзды</a></li>
+      <li><a href="toys.html">Игрушки</a></li>
+    </ul>
+    <a href="cart.html">🛒Корзина</a>
+  </nav>
+
+  <main>
+    <div class="productPoster">
+      <img src="public/toys/ballToy.png">
+      <h3>Шарик</h3>
+      <div class="productBuyInfo">
+        <p>860₽</p>
+        <button data-product="ballToy">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/toys/bearToy.png">
+      <h3>Медведь</h3>
+      <div class="productBuyInfo">
+        <p>1400₽</p>
+        <button data-product="bearToy">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/toys/coneToy.png">
+      <h3>Шишка</h3>
+      <div class="productBuyInfo">
+        <p>729₽</p>
+        <button data-product="coneToy">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/toys/dedMorozToy.png">
+      <h3>Дед мороз</h3>
+      <div class="productBuyInfo">
+        <p>1299₽</p>
+        <button data-product="dedMorozToy">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/toys/mushroomToy.png">
+      <h3>Гриб</h3>
+      <div class="productBuyInfo">
+        <p>549₽</p>
+        <button data-product="mushroomToy">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/toys/snegovikToy.png">
+      <h3>Снеговик</h3>
+      <div class="productBuyInfo">
+        <p>1099₽</p>
+        <button data-product="snegovikToy">В корзину</button>
+      </div>
+    </div>
+  </main>
+  <script src="src/BuyManager.js"></script>
+</body>
+</html>

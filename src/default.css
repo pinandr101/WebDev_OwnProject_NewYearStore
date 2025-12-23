@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-style: normal;
+  text-decoration: none;
+  color: #eeeeee;
+  list-style: none;
+}
+
+body {
+  background-color: #912728;
+}
+
+
+a {
+  cursor: pointer;
+  font-size: 1.6rem;
+}
+
+nav {
+  padding: 0 10rem;
+  display: flex;
+  justify-content: space-between;
+  background-color: #56705B;
+  height: 5rem;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  gap: 8rem;
+}
+
+nav img {
+  height: 4rem;
+}

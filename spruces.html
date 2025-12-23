@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewYearStore</title>
+  <link rel="stylesheet" href="src/default.css">
+  <link rel="stylesheet" href="src/product-grid.css">
+  <link rel="icon" href="public/logo.png">
+  
+</head>
+<body>
+
+  <nav>
+    <a href="index.html"><img src="public/logo.png"></a>
+    <ul>
+      <li><a href="spruces.html">Ёлки</a></li>
+      <li><a href="stars.html">Звёзды</a></li>
+      <li><a href="toys.html">Игрушки</a></li>
+    </ul>
+    <a href="cart.html">🛒Корзина</a>
+  </nav>
+
+  <main>
+    <div class="productPoster">
+      <img src="public/spruces/danishSpruce.png">
+      <h3>Датская ёлка в горшке</h3>
+      <div class="productBuyInfo">
+        <p>8190₽</p>
+        <button data-product="danishSpruce">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/spruces/russianSpruce.png">
+      <h3>Ель русская</h3>
+      <div class="productBuyInfo">
+        <p>1900₽</p>
+        <button data-product="russianSpruce">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/spruces/frazersPihta.png">
+      <h3>Пихта Фразера</h3>
+      <div class="productBuyInfo">
+        <p>8400₽</p>
+        <button data-product="frazersPihta">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/spruces/nordmansPihta.png">
+      <h3>Пихта Нордмана</h3>
+      <div class="productBuyInfo">
+        <p>8400₽</p>
+        <button data-product="nordmansPihta">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/spruces/udmurtsSpruce.png">
+      <h3>Удмуртская ель</h3>
+      <div class="productBuyInfo">
+        <p>3500₽</p>
+        <button data-product="udmurtsSpruce">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/spruces/cyanSpruce.png">
+      <h3>Голубая ель</h3>
+      <div class="productBuyInfo">
+        <p>10900₽</p>
+        <button data-product="cyanSpruce">В корзину</button>
+      </div>
+    </div>
+  </main>
+  <script src="src/BuyManager.js"></script>
+</body>
+</html>

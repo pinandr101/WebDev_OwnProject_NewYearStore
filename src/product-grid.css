@@ -1,0 +1,70 @@
+main {
+    display: grid;
+    margin-top: 1rem;
+    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    justify-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.productPoster {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 15rem;
+    padding: 1rem;
+    background-color: aliceblue;
+    border-radius: 2rem;
+}
+
+.productBuyInfo {
+    opacity: 0;
+    transform: translate(0, -1rem);
+    transition: all 0.4s ease;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 80%;
+    background-color: rgba(20, 20, 20, 0.9);
+    padding: 1rem 0;
+    text-align: center;
+    z-index: 2;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 2rem;
+}
+
+.productPoster img {
+    width: 15rem;
+    aspect-ratio: 1/1;
+    border-radius: 2rem;
+}
+
+.productBuyInfo p {
+    color: #dddddd;
+}
+
+#buyButton {
+    color: black;
+}
+
+.productPoster h3 {
+    color: black;
+}
+
+.productPoster:hover .productBuyInfo {
+    opacity: 1;
+    transform: translate(15%, -1rem);
+}
+
+.productBuyInfo button {
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 5rem;
+    color: black;
+}

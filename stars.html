@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewYearStore</title>
+  <link rel="stylesheet" href="src/default.css">
+  <link rel="stylesheet" href="src/product-grid.css">
+  <link rel="icon" href="public/logo.png">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html"><img src="public/logo.png"></a>
+    <ul>
+      <li><a href="spruces.html">Ёлки</a></li>
+      <li><a href="stars.html">Звёзды</a></li>
+      <li><a href="toys.html">Игрушки</a></li>
+    </ul>
+    <a href="cart.html">🛒Корзина</a>
+  </nav>
+
+  <main>
+    <div class="productPoster">
+      <img src="public/stars/bonifacitoStar.png">
+      <h3>Звезда "Бонифасито"</h3>
+      <div class="productBuyInfo">
+        <p>1200₽</p>
+        <button data-product="bonifacitoStar">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/stars/goldStar.png">
+      <h3>Золота звезда</h3>
+      <div class="productBuyInfo">
+        <p>1500₽</p>
+        <button data-product="goldStar">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/stars/purpleStar.png">
+      <h3>Фиолетовая звезда</h3>
+      <div class="productBuyInfo">
+        <p>729₽</p>
+        <button data-product="purpleStar">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/stars/santaClubStar.png">
+      <h3>Звезда "Санта Клуб"</h3>
+      <div class="productBuyInfo">
+        <p>999₽</p>
+        <button data-product="santaClubStar">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/stars/snowyStar.png">
+      <h3>Снежная звезда</h3>
+      <div class="productBuyInfo">
+        <p>649₽</p>
+        <button data-product="snowyStar">В корзину</button>
+      </div>
+    </div>
+
+    <div class="productPoster">
+      <img src="public/stars/wonderLandStar.png">
+      <h3>Звезда "Волшебные земли"</h3>
+      <div class="productBuyInfo">
+        <p>1099₽</p>
+        <button data-product="wonderLandStar">В корзину</button>
+      </div>
+    </div>
+  </main>
+  <script src="src/BuyManager.js"></script>
+</body>
+</html>
